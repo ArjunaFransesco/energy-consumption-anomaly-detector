@@ -117,5 +117,5 @@ jupyter notebook notebooks/energy_consumption_anomaly_detector_pipeline.ipynb
 - **Portfolio Website**: [https://github.com/ArjunaFransesco/arjuna-portfolio](https://github.com/ArjunaFransesco/arjuna-portfolio)
 
 
-<!-- Last Maintenance Audit: 2026-12-19 -->
+<!-- Last Maintenance Audit: 2026-12-20 -->
 <!-- Audit Sync: 09:01:25.415565 #32 -->
