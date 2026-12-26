@@ -119,3 +119,4 @@ jupyter notebook notebooks/energy_consumption_anomaly_detector_pipeline.ipynb
 
 <!-- Last Maintenance Audit: 2026-12-26 -->
 <!-- Audit Sync: 09:01:25.415565 #32 -->
+<!-- Audit Sync: 09:01:45.734697 #18 -->
